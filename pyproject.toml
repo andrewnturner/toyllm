@@ -1,0 +1,7 @@
+[project]
+name = "toyllm"
+version = "0.1.0"
+description = "Toy LLM implementation following Raschka"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["tiktoken>=0.13.0"]
